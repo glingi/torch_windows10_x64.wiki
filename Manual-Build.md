@@ -9,7 +9,7 @@ Please refer to  https://github.com/torch/torch7/wiki/Windows#luajit-and-luarock
 - path    <mingw install path>\mingw64\bin
 ```
 # Step 2. Install luajit 
-Set the following window environment variables
+1. Set the following window environment variables
 
 ```sh
 * Key        Value
@@ -17,7 +17,7 @@ Set the following window environment variables
 * LUA_DEV    C:\torch\install
 * LUA_PATH   C:\torch\install\?; C:\torch\install\?.lua; C:\torch\install\lua\?; C:\torch\install\lua\?.lua C:\torch\install\lua\?\init.lua
 ```
-Open "VS2015 x64 Native Tools Command Prompt"
+2. Open "VS2015 x64 Native Tools Command Prompt"
 ```sh
 > git clone https://github.com/torch/luajit-rocks.git
 
@@ -60,6 +60,15 @@ luajit-rocks\build> cmake -DCMAKE_INSTALL_PREFIX=C:\torch\install -DWITH_LUAJIT2
 -- Installing: C:\torch\install/./luarocks.bat
 -- Installing: C:\torch\install/./luarocks-admin.bat
 ```
+3. Create "cmake.cmd" file in "c:\torch\install" folder
+'''sh
+if %1 == -E  (
+cmake.exe  %* 
+) else (
+cmake.exe -G "NMake Makefiles" -DCMAKE_LINK_FLAGS:implib=libluajit.lib -DLUALIB=libluajit %*
+)
+'''
+
 # Step 3. Install lapack (linear algebra package)
 1. Download labpack 3.7.0 here : http://www.netlib.org/lapack/#_lapack_version_3_7_0
 2. Unzip here: C:/torch/install/lapack-3.7.0
