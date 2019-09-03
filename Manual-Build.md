@@ -68,6 +68,7 @@ luajit-rocks\build> cmake -DCMAKE_INSTALL_PREFIX=C:\torch\install -DWITH_LUAJIT2
 Name : BUILD_SHARED_LIBS   Type : BOOL,   Value : ON
 Name : CMAKE_GNUtoMS       Type : BOOL,   Value : ON
 Name : LAPACKE             Type : BOOL,   Value : ON
+Name : BUILD_TESTING       Type : BOOL,   Value : OFF
 ```
 4. Select "Configure"
 * Specify the generator for this project :  MinGW Makefiles
