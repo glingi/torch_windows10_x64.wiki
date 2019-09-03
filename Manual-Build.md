@@ -17,12 +17,12 @@ Open "VS2015 x64 Native Tools Command Prompt"
 ```sh
 > git clone https://github.com/torch/luajit-rocks.git
 
-_Cloning into 'luajit-rocks'..._
-_remote: Enumerating objects: 2737, done._
-_remote: Total 2737 (delta 0), reused 0 (delta 0), pack-reused 2737_
-_Receiving objects: 100% (2737/2737), 7.53 MiB | 4.63 MiB/s, done._
-_Resolving deltas: 100% (1759/1759), done._
-_Checking out files: 100% (950/950), done._
+// Cloning into 'luajit-rocks'...
+remote: Enumerating objects: 2737, done.
+remote: Total 2737 (delta 0), reused 0 (delta 0), pack-reused 2737
+Receiving objects: 100% (2737/2737), 7.53 MiB | 4.63 MiB/s, done.
+Resolving deltas: 100% (1759/1759), done.
+Checking out files: 100% (950/950), done.
 
 > cd luajit-rocks
 luajit-rocks> mkdir build
