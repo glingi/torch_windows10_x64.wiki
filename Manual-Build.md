@@ -59,29 +59,35 @@ luajit-rocks\build> cmake -DCMAKE_INSTALL_PREFIX=C:\torch\install -DWITH_LUAJIT2
 # Step 3. Install lapack (linear algebra package)
 1. Download labpack 3.7.0 here : http://www.netlib.org/lapack/#_lapack_version_3_7_0
 2. Unzip here: C:/torch/install/lapack-3.7.0
-3. Open "CMake GUI"
-Set CMake Setting as follows
+3. Open "CMake GUI" and set Setting as follows
 
-* [Where is the source code]
-C:/torch/install/lapack-3.7.0
-* [Where to build binaries]
-C:/torch/install/lapack-3.7.0/build	
+* [Where is the source code]    C:/torch/install/lapack-3.7.0
+* [Where to build binaries]     C:/torch/install/lapack-3.7.0/build	
 * [Add Entry]
+``` sh
 Name : BUILD_SHARED_LIBS   Type : BOOL,   Value : ON
 Name : CMAKE_GNUtoMS       Type : BOOL,   Value : ON
 Name : LAPACKE             Type : BOOL,   Value : ON
-
-Select "Configure button"
-[Specify the generator for this project]
-MinGW Makefiles
-Specify native compilers
+```
+4. Select "Configure"
+* [Specify the generator for this project]   MinGW Makefiles
+* Specify native compilers
 		
 * [Complier Setting]
+``` sh
 c/c++ compiler : <cmake install path>/mingw64/bin/x86_64-w64-mingw32-gcc.exe
 fortran compiler : <cmake install path>/mingw64/bin/x86_64-w64-mingw32-gfortran.exe
-
-
-
+```
+5. Select "Generate"
+6. Edit several files as follows : https://github.com/Reference-LAPACK/lapack/pull/107/files
+7. Add the following code in ..\lapack-3.7.0\build\SRC\CMakeFiles\lapack.dir\link.txt
+``` sh
+x86_64-w64-mingw32-gfortran.exe  ...  -Wl,--allow-multiple-definition
+```
+8. Build
+``` sh
+lapack-3.7.0\build> mingw32-make
+```
 # Step 4. Reinstall Torch
 Open "Window Command Prompt
 ```sh
