@@ -70,10 +70,10 @@ Name : CMAKE_GNUtoMS       Type : BOOL,   Value : ON
 Name : LAPACKE             Type : BOOL,   Value : ON
 ```
 4. Select "Configure"
-* [Specify the generator for this project]   MinGW Makefiles
+* Specify the generator for this project :  MinGW Makefiles
 * Specify native compilers
 		
-* [Complier Setting]
+* Complier Setting
 ``` sh
 c/c++ compiler : <cmake install path>/mingw64/bin/x86_64-w64-mingw32-gcc.exe
 fortran compiler : <cmake install path>/mingw64/bin/x86_64-w64-mingw32-gfortran.exe
