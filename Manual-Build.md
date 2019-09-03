@@ -17,44 +17,44 @@ Open "VS2015 x64 Native Tools Command Prompt"
 ```sh
 > git clone https://github.com/torch/luajit-rocks.git
 
-Cloning into 'luajit-rocks'...
-remote: Enumerating objects: 2737, done.
-remote: Total 2737 (delta 0), reused 0 (delta 0), pack-reused 2737
-Receiving objects: 100% (2737/2737), 7.53 MiB | 4.63 MiB/s, done.
-Resolving deltas: 100% (1759/1759), done.
-Checking out files: 100% (950/950), done.
+_Cloning into 'luajit-rocks'..._
+_remote: Enumerating objects: 2737, done._
+_remote: Total 2737 (delta 0), reused 0 (delta 0), pack-reused 2737_
+_Receiving objects: 100% (2737/2737), 7.53 MiB | 4.63 MiB/s, done._
+_Resolving deltas: 100% (1759/1759), done._
+_Checking out files: 100% (950/950), done._
 
 > cd luajit-rocks
 luajit-rocks> mkdir build
 luajit-rocks> cd build
 luajit-rocks\build> cmake .. -DCMAKE_INSTALL_PREFIX=C:\torch\install -DWITH_LUAJIT21=ON -G "NMake Makefiles" -DCMAKE_BUILD_TYPE=Release
 
--- The C compiler identification is MSVC 19.0.24215.1
--- The CXX compiler identification is MSVC 19.0.24215.1
-...
--- Configuring done
--- Generating done
--- Build files have been written to: C:/luajit-rocks/build
+_-- The C compiler identification is MSVC 19.0.24215.1_
+_-- The CXX compiler identification is MSVC 19.0.24215.1_
+_..._
+_-- Configuring done_
+_-- Generating done_
+_-- Build files have been written to: C:/luajit-rocks/build_
  
 luajit-rocks\build> nmake
 
 Microsoft (R) Program Maintenance Utility Version 14.00.24210.0
 Copyright (C) Microsoft Corporation.  All rights reserved.
 
-Scanning dependencies of target minilua
-[  3%] Building C object luajit-2.1/CMakeFiles/minilua.dir/src/host/minilua.c.obj
-minilua.c
-...
-[ 75%] Linking C static library luajit-static.lib
-[100%] Built target luajit-static
+_Scanning dependencies of target minilua_
+_[  3%] Building C object luajit-2.1/CMakeFiles/minilua.dir/src/host/minilua.c.obj_
+_minilua.c_
+_..._
+_[ 75%] Linking C static library luajit-static.lib_
+_[100%] Built target luajit-static_
 
 luajit-rocks\build> cmake -DCMAKE_INSTALL_PREFIX=C:\torch\install -DWITH_LUAJIT21=ON -G "NMake Makefiles" -P cmake_install.cmake -DCMAKE_BUILD_TYPE=Release
 
--- Install configuration: "Release"
--- Installing: C:\torch\install/include/luaconf.h
-...
--- Installing: C:\torch\install/./luarocks.bat
--- Installing: C:\torch\install/./luarocks-admin.bat
+_-- Install configuration: "Release"_
+_-- Installing: C:\torch\install/include/luaconf.h_
+_..._
+_-- Installing: C:\torch\install/./luarocks.bat_
+_-- Installing: C:\torch\install/./luarocks-admin.bat_
 ```
 # Step 3. Install labpack
 download labpack 3.7.0 : http://www.netlib.org/lapack/#_lapack_version_3_7_0
