@@ -60,14 +60,14 @@ luajit-rocks\build> cmake -DCMAKE_INSTALL_PREFIX=C:\torch\install -DWITH_LUAJIT2
 -- Installing: C:\torch\install/./luarocks.bat
 -- Installing: C:\torch\install/./luarocks-admin.bat
 ```
-3. Create "cmake.cmd" file in "c:\torch\install" folder
-'''sh
+3. Create the following "cmake.cmd" file in "c:\torch\install" folder
+```sh
 if %1 == -E  (
 cmake.exe  %* 
 ) else (
 cmake.exe -G "NMake Makefiles" -DCMAKE_LINK_FLAGS:implib=libluajit.lib -DLUALIB=libluajit %*
 )
-'''
+```
 
 # Step 3. Install lapack (linear algebra package)
 1. Download labpack 3.7.0 here : http://www.netlib.org/lapack/#_lapack_version_3_7_0
