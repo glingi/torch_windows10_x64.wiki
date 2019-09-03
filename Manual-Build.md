@@ -56,8 +56,30 @@ luajit-rocks\build> cmake -DCMAKE_INSTALL_PREFIX=C:\torch\install -DWITH_LUAJIT2
 -- Installing: C:\torch\install/./luarocks.bat
 -- Installing: C:\torch\install/./luarocks-admin.bat
 ```
-# Step 3. Install labpack
-download labpack 3.7.0 : http://www.netlib.org/lapack/#_lapack_version_3_7_0
+# Step 3. Install lapack (linear algebra package)
+Download labpack 3.7.0 here : http://www.netlib.org/lapack/#_lapack_version_3_7_0
+Unzip here: C:/torch/install/lapack-3.7.0
+Open "CMake GUI"
+Set CMake Setting as follows
+
+* [Where is the source code]
+C:/torch/install/lapack-3.7.0
+* [Where to build binaries]
+C:/torch/install/lapack-3.7.0/build	
+* [Add Entry]
+Name : BUILD_SHARED_LIBS   Type : BOOL,   Value : ON
+Name : CMAKE_GNUtoMS       Type : BOOL,   Value : ON
+Name : LAPACKE             Type : BOOL,   Value : ON
+
+Select "Configure button"
+[Specify the generator for this project]
+MinGW Makefiles
+Specify native compilers
+		
+* [Complier Setting]
+c/c++ compiler : <cmake install path>/mingw64/bin/x86_64-w64-mingw32-gcc.exe
+fortran compiler : <cmake install path>/mingw64/bin/x86_64-w64-mingw32-gfortran.exe
+
 
 
 # Step 4. Reinstall Torch
