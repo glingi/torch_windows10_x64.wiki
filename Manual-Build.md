@@ -2,12 +2,12 @@ Refer to https://github.com/torch/torch7/wiki/Windows#luajit-and-luarocks
 
 # Step 1. Install luajit 
 Set the following window environment variables
-''
-key           value
+
+## key           value
 * LUA_CPATH  C:\torch\install\?.dll; C:\torch\install\lib\?.dll;
 * LUA_DEV  C:\torch\install
 * LUA_PATH  C:\torch\install\?; C:\torch\install\?.lua; C:\torch\install\lua\?; C:\torch\install\lua\?.lua C:\torch\install\lua\?\init.lua
-''
+'
 > git clone https://github.com/torch/luajit-rocks.git
 > cd luajit-rocks
 luajit-rocks> mkdir build
