@@ -98,6 +98,17 @@ fortran compiler : <cmake install path>/mingw64/bin/x86_64-w64-mingw32-gfortran.
 8. Build (it will take a few minutes)
 ``` sh
 lapack-3.7.0\build> mingw32-make
+
+Scanning dependencies of target blas
+[  0%] Building Fortran object BLAS/SRC/CMakeFiles/blas.dir/isamax.f.obj
+...
+[ 99%] Building C object LAPACKE/CMakeFiles/lapacke.dir/utils/lapacke_ztr_trans.c.obj
+[100%] Linking C shared library ..\bin\liblapacke.dll
+Microsoft (R) Library Manager Version 14.00.24215.1
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+   Creating library ..\lib\liblapacke.lib and object ..\lib\liblapacke.exp
+[100%] Built target lapacke
 ```
 # Step 4. Reinstall Torch
 Open "Window Command Prompt
