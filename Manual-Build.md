@@ -80,7 +80,7 @@ fortran compiler : <cmake install path>/mingw64/bin/x86_64-w64-mingw32-gfortran.
 ```
 5. Select "Generate"
 6. Edit several files as follows : https://github.com/Reference-LAPACK/lapack/pull/107/files
-7. Add the following code in ..\lapack-3.7.0\build\SRC\CMakeFiles\lapack.dir\link.txt
+7. Open "..\lapack-3.7.0\build\SRC\CMakeFiles\lapack.dir\link.txt" and add the following code
 ``` sh
 x86_64-w64-mingw32-gfortran.exe  ...  -Wl,--allow-multiple-definition
 ```
