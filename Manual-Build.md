@@ -3,7 +3,7 @@ Please refer to  https://github.com/torch/torch7/wiki/Windows#luajit-and-luarock
 1. Visual Studio 2015 (need sign in) : https://visualstudio.microsoft.com/ko/vs/older-downloads/
 2. CMake : https://github.com/Kitware/CMake/releases/download/v3.15.2/cmake-3.15.2-win64-x64.msi
 3. MinGW64 : https://sourceforge.net/projects/mingw-w64/
-3.1 Add "mingw install path"\mingw64\bin" folder into window environment variables
+-_ Add "mingw install path"\mingw64\bin" folder into window environment variables_
 
 # Step 2. Install luajit 
 Set the following window environment variables
