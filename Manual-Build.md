@@ -86,7 +86,7 @@ fortran compiler : <cmake install path>/mingw64/bin/x86_64-w64-mingw32-gfortran.
 ``` sh
 -Wl,--allow-multiple-definition
 ```
-8. Build
+8. Build (it will take a few minutes)
 ``` sh
 lapack-3.7.0\build> mingw32-make
 ```
