@@ -73,7 +73,6 @@ Name : BUILD_TESTING       Type : BOOL,   Value : OFF
 ``` sh
 [Specify the generator for this project]  MinGW Makefiles
 [Specify native compilers]	
-[Complier Setting]
 c/c++ compiler : <cmake install path>/mingw64/bin/x86_64-w64-mingw32-gcc.exe
 fortran compiler : <cmake install path>/mingw64/bin/x86_64-w64-mingw32-gfortran.exe
 ```
